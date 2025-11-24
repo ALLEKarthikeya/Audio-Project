@@ -1,0 +1,5 @@
+UrbanSound8K/
+*.wav
+*.mp3
+__pycache__/
+*.pkl
